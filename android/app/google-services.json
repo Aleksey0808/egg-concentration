@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940683803414",
+    "project_id": "egg-concentration-3aef4",
+    "storage_bucket": "egg-concentration-3aef4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940683803414:android:f553afcc3031cb99ef6e37",
+        "android_client_info": {
+          "package_name": "com.eggconcentrationn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmO1eqoPSe6z7yrrRvAVVMx9Aw9QNRXU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
